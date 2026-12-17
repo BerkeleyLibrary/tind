@@ -33,7 +33,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'marc', '~> 1.0'
   spec.add_dependency 'rchardet', '~> 1.8'
   spec.add_dependency 'rest-client', '~> 2.1'
-  spec.add_dependency 'rubyzip', '~> 2.3', '< 3.0'
+  spec.add_dependency 'rubyzip', '~> 3.7'
   spec.add_dependency 'typesafe_enum', '~> 0.3'
 
   # rubocop:disable Gemspec/DevelopmentDependencies
@@ -43,7 +43,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'dotenv', '~> 2.7'
   spec.add_development_dependency 'equivalent-xml', '~> 0.6'
   spec.add_development_dependency 'rake', '~> 13.0'
-  spec.add_development_dependency 'roo', '~> 2.8'
+  spec.add_development_dependency 'roo', '~> 4.0'
   spec.add_development_dependency 'rspec', '~> 3.10'
   spec.add_development_dependency 'rubocop', '= 1.77'
   spec.add_development_dependency 'rubocop-rake', '~> 0.5'
@@ -51,6 +51,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'ruby-prof', '~> 1.7'
   spec.add_development_dependency 'simplecov', '~> 0.21'
   spec.add_development_dependency 'simplecov-rcov', '~> 0.2'
+  spec.add_development_dependency 'tzinfo-data'
   spec.add_development_dependency 'webmock', '~> 3.12'
   # rubocop:enable Gemspec/DevelopmentDependencies
 end

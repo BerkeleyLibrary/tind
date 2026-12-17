@@ -1,3 +1,7 @@
+# 0.9.0 (2026-12-16)
+
+- Upgrade to latest version of RubyZip.
+
 # 0.8.0 (2025-07-28)
 
 - Upgrade to latest version of berkeley_library-alma.

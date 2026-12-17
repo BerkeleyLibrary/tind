@@ -143,16 +143,12 @@ module BerkeleyLibrary
         end
 
         def write_zipfile(out)
-          io = Zip::OutputStream.write_buffer(out) do |zip|
+          Zip::OutputStream.write_buffer(out) do |zip|
             # Workaround for https://github.com/sparklemotion/nokogiri/issues/2773
             class << zip; def external_encoding; end; end
 
             each_document { |doc| write_zip_entry(doc, zip) }
           end
-          # NOTE: Zip::OutputStream plays games with the stream and
-          #   doesn't necessarily write everything unless flushed, see:
-          #   https://github.com/rubyzip/rubyzip/issues/265
-          io.flush
         end
 
         def write_zip_entry(doc, zip)
